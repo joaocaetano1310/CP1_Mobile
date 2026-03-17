@@ -42,4 +42,4 @@ O objetivo do aplicativo é permitir o cadastro de informações do usuário por
 
 ## Demonstração
 
-Link do vídeo: (coloque aqui o link do seu vídeo)
+Link do vídeo: https://youtube.com/shorts/7ggb7QglxBo?feature=share
